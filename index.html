@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhani Kothari | Personal Portfolio</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Personal portfolio of Suhani Kothari, a second-year B.Tech IT student at VIT Vellore. Exploring web development, UI/UX design, and software engineering.">
+    <meta name="keywords" content="Suhani Kothari, VIT Vellore, B.Tech IT, Portfolio, Web Developer, UI/UX, Student Portfolio, Traveloop">
+    <meta name="author" content="Suhani Kothari">
+    
+    <!-- Google Fonts: Plus Jakarta Sans for headers, Inter for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Reliable Global Background System -->
+    <div class="site-bg" aria-hidden="true">
+        <div class="bg-photo"></div>
+        <div class="bg-gradient"></div>
+        <div class="bg-grid"></div>
+        <!-- Interactive Mouse Follower Glow -->
+        <div class="interactive-glow" id="interactive-glow"></div>
+    </div>
+
+    <!-- 1. FIXED TOP NAVBAR -->
+    <header class="navbar-header" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">Suhani</span><span class="logo-dot">.</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Mobile Menu Toggle Button (Hamburger) -->
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN ONE-PAGE CONTENT -->
+    <main>
+        
+        <!-- 2. HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="section-container hero-container">
+                <!-- Hero Left: Heading and Bio -->
+                <div class="hero-content">
+                    <div class="badge reveal">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Second-Year B.Tech IT Student</span>
+                    </div>
+                    
+                    <h1 class="hero-title reveal">
+                        Hi, I’m <span class="gradient-text animate-gradient">Suhani Kothari</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle reveal" style="min-height: 2.2rem;">
+                        I’m a <span id="typed-text" class="gradient-text animate-gradient"></span><span id="typed-cursor" class="typed-cursor">|</span>
+                    </h2>
+                    
+                    <p class="hero-description reveal">
+                        Second-year B.Tech IT student at VIT Vellore exploring frontend development, UI/UX design, and practical tech projects.
+                    </p>
+                    
+                    <div class="hero-buttons reveal">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>📂 View Projects</span>
+                        </a>
+                        <a href="resume.pdf" class="btn btn-secondary" download>
+                            <span>📄 Download Resume</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Right: Portrait Photo Card Frame (No circular styling) -->
+                <div class="hero-visual reveal reveal-right">
+                    <div class="portrait-card-container">
+                        <!-- Floating badges (positioned absolute around container) -->
+                        <div class="float-badge f-1">
+                            <span class="badge-icon">🎨</span>
+                            <span>UI/UX</span>
+                        </div>
+                        <div class="float-badge f-2">
+                            <span class="badge-icon">💻</span>
+                            <span>Frontend</span>
+                        </div>
+                        <div class="float-badge f-3">
+                            <span class="badge-icon">⚡</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="float-badge f-4">
+                            <span class="badge-icon">🎓</span>
+                            <span>B.Tech IT</span>
+                        </div>
+
+                        <div class="portrait-card">
+                            <div class="portrait-card-inner">
+                                <!-- Tries profile.jpg, then profile.jpeg, then falls back to initials card -->
+                                <img src="profile.jpeg" id="hero-profile-img" alt="Suhani Kothari" class="profile-img" onerror="handleHeroImageFallback(this)">
+                                <div id="hero-avatar-fallback" class="portrait-fallback-card" style="display: none;">
+                                    <span class="fallback-initials">SK</span>
+                                    <span class="fallback-text">Profile Photo Coming Soon</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT SECTION -->
+        <section id="about" class="about-section scroll-offset">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">About</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <!-- About Text -->
+                    <div class="about-text reveal reveal-left">
+                        <h3>My Background</h3>
+                        <p>
+                            I’m Suhani Kothari, a <span class="about-highlight">second-year B.Tech IT student</span> at VIT Vellore, from <span class="about-highlight">Indore, Madhya Pradesh</span>.
+                        </p>
+                        <p>
+                            I’ve stepped into web development, OOPS, DSA, and software engineering — and right now, I’d say I’m mostly trying to make my CSS behave and my JavaScript not throw errors :)
+                        </p>
+                        <p>
+                            I’m learning by actually building projects instead of just reading theory, with a little UI/UX obsession on the side.
+                        </p>
+                    </div>
+                    
+                    <!-- About Info Cards (6 Cards Layout) -->
+                    <div class="about-cards reveal reveal-right">
+                        <!-- Card 1 -->
+                        <div class="info-card">
+                            <div class="card-icon">🎓</div>
+                            <div class="card-info">
+                                <span class="info-label">Degree</span>
+                                <span class="info-value">Second-year B.Tech IT</span>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="info-card">
+                            <div class="card-icon">🏛️</div>
+                            <div class="card-info">
+                                <span class="info-label">College</span>
+                                <span class="info-value">VIT Vellore</span>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="info-card">
+                            <div class="card-icon">📍</div>
+                            <div class="card-info">
+                                <span class="info-label">Location</span>
+                                <span class="info-value">Indore, Madhya Pradesh</span>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="info-card">
+                            <div class="card-icon">💻</div>
+                            <div class="card-info">
+                                <span class="info-label">Focus</span>
+                                <span class="info-value">Frontend Development</span>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="info-card">
+                            <div class="card-icon">🎨</div>
+                            <div class="card-info">
+                                <span class="info-label">Focus</span>
+                                <span class="info-value">UI/UX Design</span>
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="info-card highlight-card">
+                            <div class="card-icon">🚀</div>
+                            <div class="card-info">
+                                <span class="info-label">Status</span>
+                                <span class="info-value">Building Projects & Exploring Internships</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MY LEARNING SPACE (Orbiting CSS visual) -->
+        <section id="learning-space" class="learning-space-section scroll-offset">
+            <div class="section-container learning-space-container">
+                <!-- Left Side: Text description -->
+                <div class="learning-space-content reveal reveal-left">
+
+                    <h2 class="learning-space-title">My Learning Space</h2>
+                    <p class="learning-space-desc">
+                        I’m building my foundation through frontend development, programming concepts, software engineering, and hands-on projects.
+                    </p>
+                </div>
+                
+                <!-- Right Side: Interactive Redesigned Learning Orbit -->
+                <div class="learning-space-visual reveal reveal-zoom">
+                    <div class="orbit-visual-container">
+                        <!-- Rotating background orbit paths (no labels inside, only visual paths) -->
+                        <div class="orbit-path orbit-path-1 spin-clockwise"></div>
+                        <div class="orbit-path orbit-path-2 spin-counter"></div>
+                        <div class="orbit-path orbit-path-3 spin-clockwise"></div>
+
+                        <!-- Center Anchor Card -->
+                        <div class="orbit-center-container">
+                            <div class="orbit-center-card">
+                                <span class="core-icon">🚀</span>
+                                <span class="core-title">Currently<br>Exploring</span>
+                            </div>
+                        </div>
+
+                        <!-- Upright floating skill pills (siblings, not children of spinning paths) -->
+                        <!-- Ring 1 (Inner) -->
+                        <div class="orbit-pill-wrapper o-pos-1 float-1">
+                            <span class="orbit-pill b-lavender">Frontend</span>
+                        </div>
+                        <div class="orbit-pill-wrapper o-pos-2 float-2">
+                            <span class="orbit-pill b-cyan">UI/UX</span>
+                        </div>
+
+                        <!-- Ring 2 (Middle) -->
+                        <div class="orbit-pill-wrapper o-pos-3 float-3">
+                            <span class="orbit-pill b-pink">JavaScript</span>
+                        </div>
+                        <div class="orbit-pill-wrapper o-pos-4 float-4">
+                            <span class="orbit-pill b-lavender">React Basics</span>
+                        </div>
+                        <div class="orbit-pill-wrapper o-pos-5 float-1">
+                            <span class="orbit-pill b-cyan">Projects</span>
+                        </div>
+
+                        <!-- Ring 3 (Outer) -->
+                        <div class="orbit-pill-wrapper o-pos-6 float-2">
+                            <span class="orbit-pill b-pink">OOPS</span>
+                        </div>
+                        <div class="orbit-pill-wrapper o-pos-7 float-3">
+                            <span class="orbit-pill b-cyan">DSA</span>
+                        </div>
+                        <div class="orbit-pill-wrapper o-pos-8 float-4 hide-mobile">
+                            <span class="orbit-pill b-lavender">Software Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SKILLS SECTION -->
+        <section id="skills" class="skills-section scroll-offset reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">My Skills & Coursework</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <p class="section-subtitle" style="text-align: center; max-width: 600px; margin: -10px auto 40px; color: var(--text-secondary); font-size: 1rem;">
+                    A snapshot of the tools, concepts, and technologies I’m currently learning through coursework, projects, and practice.
+                </p>
+                
+                <div class="skills-grid">
+                    <!-- Frontend Development -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <span class="card-emoji">🌐</span>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <p class="skills-card-desc">Building responsive and clean web interfaces using core frontend technologies.</p>
+                        <div class="skills-list">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React Basics</span>
+                            <span class="skill-tag">Responsive Design</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Programming -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <span class="card-emoji">⚙️</span>
+                            <h3>Programming</h3>
+                        </div>
+                        <p class="skills-card-desc">Strengthening programming fundamentals through academic coursework and problem-solving.</p>
+                        <div class="skills-list">
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">DSA Basics</span>
+                            <span class="skill-tag">OOPS</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Software Engineering -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <span class="card-emoji">📚</span>
+                            <h3>Software Engineering</h3>
+                        </div>
+                        <p class="skills-card-desc">Learning how software systems are planned, documented, designed, and tested.</p>
+                        <div class="skills-list">
+                            <span class="skill-tag">Software Engineering</span>
+                            <span class="skill-tag">UML</span>
+                            <span class="skill-tag">SRS Documentation</span>
+                            <span class="skill-tag">Test Cases</span>
+                            <span class="skill-tag">System Design Basics</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Design & Tools -->
+                    <div class="skills-card">
+                        <div class="skills-card-header">
+                            <span class="card-emoji">🎨</span>
+                            <h3>Design & Tools</h3>
+                        </div>
+                        <p class="skills-card-desc">Using tools that support coding, design, collaboration, and visual communication.</p>
+                        <div class="skills-list">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Canva</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROJECTS SECTION -->
+        <section id="projects" class="projects-section scroll-offset">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">My Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Project 1: Traveloop -->
+                    <div class="project-card reveal" data-project="project-traveloop">
+                        <div class="project-banner p-grad-4">
+                            <span class="project-badge">Active Repo</span>
+                            <span class="banner-icon">✈️</span>
+                            <div class="banner-shapes">
+                                <span class="shape-circle"></span>
+                                <span class="shape-square"></span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Traveloop</h3>
+                            <p class="project-desc">
+                                A travel planning project focused on itinerary planning, destination exploration, budget tracking, and creating a more organized travel experience.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">GitHub</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-project-detail btn-text" onclick="openModal('project-traveloop')">View Details →</button>
+                                <a href="https://github.com/suhani-kothari/Traveloop" target="_blank" class="github-icon-link" aria-label="GitHub Repository">
+                                    <svg viewBox="0 0 24 24" class="svg-icon"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.162 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2: HMS -->
+                    <div class="project-card reveal" data-project="project-hms">
+                        <div class="project-banner p-grad-1">
+                            <span class="banner-icon">🏥</span>
+                            <div class="banner-shapes">
+                                <span class="shape-circle-ring"></span>
+                                <span class="shape-bar"></span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Hospital Management System</h3>
+                            <p class="project-desc">
+                                A patient record management project built using C/C++ concepts with features like adding, viewing, searching, updating, and deleting patient records. Exposes Flask dashboard logs.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">C/C++</span>
+                                <span class="tag">File Handling</span>
+                                <span class="tag">Flask Basics</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-project-detail btn-text" onclick="openModal('project-hms')">View Details →</button>
+                                <span class="link-disabled" title="GitHub repository is not available yet.">Coming Soon</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Waste Segregation -->
+                    <div class="project-card reveal" data-project="project-waste">
+                        <div class="project-banner p-grad-2">
+                            <span class="banner-icon">🤖</span>
+                            <div class="banner-shapes">
+                                <span class="shape-grid"></span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Waste Segregation System</h3>
+                            <p class="project-desc">
+                                An Arduino-based project idea using sensors and servo logic to automatically separate wet and dry waste, focusing on practical embedded system application.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Arduino UNO</span>
+                                <span class="tag">Sensors</span>
+                                <span class="tag">Embedded C</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-project-detail btn-text" onclick="openModal('project-waste')">View Details →</button>
+                                <span class="link-disabled" title="GitHub repository is not available yet.">Coming Soon</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Software Eng SRS -->
+                    <div class="project-card reveal" data-project="project-docs">
+                        <div class="project-banner p-grad-3">
+                            <span class="banner-icon">📄</span>
+                            <div class="banner-shapes">
+                                <span class="shape-lines"></span>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Student Exchange Docs</h3>
+                            <p class="project-desc">
+                                A Software Engineering coursework project involving SRS documentation, UML diagrams, use case diagrams, activity diagrams, class diagrams, test cases, and system planning.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">SRS</span>
+                                <span class="tag">UML Diagrams</span>
+                                <span class="tag">Software Eng.</span>
+                                <span class="tag">Docs</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-project-detail btn-text" onclick="openModal('project-docs')">View Details →</button>
+                                <a href="#" onclick="alert('Viewing SRS Documentation: Document link placeholder.'); return false;" class="github-icon-link" aria-label="View Documentation">
+                                    <span>📄 View Docs</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EXPERIENCE SECTION -->
+        <section id="experience" class="experience-section scroll-offset">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Clubs & Experience</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Event 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025</div>
+                        <div class="timeline-content">
+                            <h3>Hackathon Participant</h3>
+                            <span class="timeline-org">Hack-Bee | IEEE CS Chapter</span>
+                            <p>Collaborated with a team to brainstorm, prototype, and present software solutions. Gained valuable experience in rapid ideation, teamwork, problem-solving, and project presentation.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Design Contributions</h3>
+                            <span class="timeline-org">IEEE WIE & GDG Chapters</span>
+                            <p>Contributed to design-related activities for IEEE WIE and GDG. Explored creating posters, recruitment creatives, layout ideas, branding suggestions, and visual communication using design tools like Canva and Figma.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Event 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Academic</div>
+                        <div class="timeline-content">
+                            <h3>Academic Projects</h3>
+                            <span class="timeline-org">VIT Coursework</span>
+                            <p>Worked on beginner-level academic projects involving Object-Oriented Programming (OOPS), Software Engineering blueprints, Data Structures and Algorithms (DSA), technical documentation, and basic web development.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. RESUME SECTION -->
+        <section id="resume" class="resume-section scroll-offset">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Academics & Resume</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="resume-wrapper reveal">
+                    <div class="resume-card-detail">
+                        <div class="res-icon">🎓</div>
+                        <div class="res-text">
+                            <h3>Bachelor of Technology in Information Technology</h3>
+                            <span class="res-sub">VIT Vellore</span>
+                            <p class="res-duration">2025 – Present</p>
+                            <p class="res-desc">
+                                Strengthening my skills in core IT systems, data structures, object-oriented concepts, software modeling blueprints, and practical coding exercises.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-download-box">
+                        <p>Want to know more about my academics, projects, and skills?</p>
+                        <a href="resume.pdf" class="btn btn-primary" download>
+                            <span>📥 Download Resume (PDF)</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT SECTION -->
+        <section id="contact" class="contact-section scroll-offset">
+            <div class="section-container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Info Details -->
+                    <div class="contact-info reveal">
+                        <h3>Get in Touch</h3>
+                        <p>I am open to discuss web projects, internship opportunities, event collaborations, or design ideas. Drop a mail or check my links below:</p>
+                        
+                        <div class="contact-details">
+                            <a href="mailto:suhanikothari81@gmail.com" class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <span class="contact-val">suhanikothari81@gmail.com</span>
+                                </div>
+                            </a>
+                            
+                            <a href="https://www.linkedin.com/in/suhani-kothari-3b30823b3" target="_blank" class="contact-item">
+                                <span class="contact-icon">🔗</span>
+                                <div class="contact-text">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <span class="contact-val">linkedin.com/in/suhani-kothari...</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="contact-form-container reveal">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Hey Suhani, I loved your portfolio!..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>🚀 Send Message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 9. FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Suhani Kothari. Built with HTML, CSS & JavaScript.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/suhani-kothari" target="_blank" aria-label="GitHub">GitHub</a>
+                <span class="social-divider">·</span>
+                <a href="https://www.linkedin.com/in/suhani-kothari-3b30823b3" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                <span class="social-divider">·</span>
+                <a href="mailto:suhanikothari81@gmail.com" aria-label="Email">Email</a>
+            </div>
+            <a href="#home" class="scroll-top-btn" id="scroll-top-btn" aria-label="Back to top">↑</a>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE MODAL OVERLAYS FOR DETAILS (Pure CSS/JS) -->
+    <!-- Traveloop Modal -->
+    <div class="modal-overlay" id="modal-project-traveloop" role="dialog" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal('project-traveloop')" aria-label="Close modal">×</button>
+            <div class="modal-header">
+                <h2>Traveloop</h2>
+                <div class="modal-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">GitHub</span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p><strong>Overview:</strong> Traveloop is an interactive travel organizer and itinerary planner designed to simplify how users map out their journeys. It helps users discover destinations, plan day-by-day activities, and keep track of travel budgets efficiently.</p>
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Dynamic travel planning grids to lay out daily timelines.</li>
+                    <li>Destination search & curation dashboard components.</li>
+                    <li>Integrated budget logging module to track food, lodging, and transport costs.</li>
+                    <li>State management features using React hooks to maintain travel lists dynamically.</li>
+                </ul>
+                <h3>What I Learned</h3>
+                <p>I expanded my knowledge of modern frontend components using React. I practiced modular component organization, managing user states with hooks, implementing clean visual themes, and deploying file changes using Git/GitHub.</p>
+            </div>
+            <div class="modal-footer">
+                <a href="https://github.com/suhani-kothari/Traveloop" target="_blank" class="btn btn-secondary">
+                    <span>View GitHub Repository</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HMS Modal -->
+    <div class="modal-overlay" id="modal-project-hms" role="dialog" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal('project-hms')" aria-label="Close modal">×</button>
+            <div class="modal-header">
+                <h2>Hospital Management System</h2>
+                <div class="modal-tags">
+                    <span class="tag">C/C++</span>
+                    <span class="tag">File Handling</span>
+                    <span class="tag">Flask basics</span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p><strong>Overview:</strong> A patient record database console application built to manage Patient logs. Built to reinforce C++ Object-Oriented Programming (OOPS) structures, pointers, dynamic memory, and system design.</p>
+                <h3>Key Features</h3>
+                <ul>
+                    <li>CRUD patient records (Create, Read, Update, Delete) via terminal.</li>
+                    <li>Persistent data storage using C++ file streams (<code>fstream</code>) to prevent data corruption.</li>
+                    <li>Database index searching to look up patient logs by ID or Diagnosis.</li>
+                    <li>Backend wrapping: Gained experience with Python and Flask by building a lightweight web wrapper that displays records from database files.</li>
+                </ul>
+                <h3>What I Learned</h3>
+                <p>Improved file handling structures, basic input sanitization techniques, and class relationships. I also learned the fundamentals of how Python's Flask framework can interface with static log files to present backend data on web dashboards.</p>
+            </div>
+            <div class="modal-footer">
+                <span class="btn btn-secondary disabled-btn">GitHub Coming Soon</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Waste Segregation Modal -->
+    <div class="modal-overlay" id="modal-project-waste" role="dialog" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal('project-waste')" aria-label="Close modal">×</button>
+            <div class="modal-header">
+                <h2>Waste Segregation System</h2>
+                <div class="modal-tags">
+                    <span class="tag">Arduino UNO</span>
+                    <span class="tag">Sensors</span>
+                    <span class="tag">Embedded C</span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p><strong>Overview:</strong> An embedded hardware design concept addressing waste sorting. Uses an Arduino microcontroller to identify moisture profiles and adjust servo gates to separate wet and dry waste automatically.</p>
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Moisture sensor reading interface to differentiate wet organic trash from dry waste.</li>
+                    <li>Ultrasonic sensor calibration to trigger the servo logic only when trash is present.</li>
+                    <li>Servo motor alignment to route garbage to the correct bins (left vs right).</li>
+                    <li>Embedded status reporting using status LEDs (Red/Green/Blue).</li>
+                </ul>
+                <h3>What I Learned</h3>
+                <p>Gained experience with physical computing by writing microcontroller code in Embedded C. Handled hardware inputs, logic processing loops, and calibrated servos to actuate based on sensor values. This project made me appreciate how coding can solve environmental waste challenges.</p>
+            </div>
+            <div class="modal-footer">
+                <span class="btn btn-secondary disabled-btn">GitHub Coming Soon</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Student Exchange Docs Modal -->
+    <div class="modal-overlay" id="modal-project-docs" role="dialog" aria-hidden="true">
+        <div class="modal-card">
+            <button class="modal-close" onclick="closeModal('project-docs')" aria-label="Close modal">×</button>
+            <div class="modal-header">
+                <h2>Student Exchange Documentation</h2>
+                <div class="modal-tags">
+                    <span class="tag">SRS</span>
+                    <span class="tag">UML Diagrams</span>
+                    <span class="tag">Software Engineering</span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p><strong>Overview:</strong> An in-depth Software Engineering coursework project designing a Student Exchange Portal. Focuses on requirements gathering, modeling user workflows, and structural planning before writing code.</p>
+                <h3>Key Features</h3>
+                <ul>
+                    <li>Complete Software Requirement Specification (SRS) defining functional modules and constraints.</li>
+                    <li>UML Use Case, Activity, and Class diagrams illustrating roles (Students, Universities, Administrators).</li>
+                    <li>Database schema mapping for users, applications, and university configurations.</li>
+                    <li>Unit testing templates and validation workflows.</li>
+                </ul>
+                <h3>What I Learned</h3>
+                <p>Understood the lifecycle of software engineering. I learned UML visualization using modeling tools and developed critical skills in scope definition, SRS writing, and mapping architecture blueprints.</p>
+            </div>
+            <div class="modal-footer">
+                <a href="#" onclick="alert('Viewing SRS Documentation: Document link placeholder.'); return false;" class="btn btn-secondary">
+                    <span>View Documentation</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Scripts -->
+    <script>
+        // Failover Image Handler for Hero Portrait (Tries profile.jpeg, then profile.jpg, then shows initials fallback card)
+        function handleHeroImageFallback(img) {
+            if (img.src.includes('profile.jpeg')) {
+                img.src = 'profile.jpg'; // Check local profile.jpg
+            } else {
+                img.style.display = 'none'; // Hide the image element
+                document.getElementById('hero-avatar-fallback').style.display = 'flex'; // Display initials
+            }
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
